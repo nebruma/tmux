@@ -26,8 +26,12 @@ Then press `prefix + I` to install.
 
 Clone this repository and source the flavour file from `~/.tmux.conf`:
 
+```sh
+git clone https://github.com/nebruma/tmux ~/.local/share/nebruma/tmux
+```
+
 ```tmux
-source-file ~/git/nebruma/tmux/themes/nebruma-dark.conf
+source-file ~/.local/share/nebruma/tmux/themes/nebruma-dark.conf
 ```
 
 Reload tmux with `tmux source-file ~/.tmux.conf`.
