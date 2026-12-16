@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Nebruma for tmux (palette v0.1.0)
+# Nebruma for tmux (palette v0.1.2)
 # Generated from @nebruma/palette — do not edit by hand.
 set -euo pipefail
 
